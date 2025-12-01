@@ -1,0 +1,22 @@
+# Core ML & Data
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==2.1.2
+joblib==1.4.2
+
+# Visualization
+plotly==5.24.1
+
+# Dashboard
+streamlit==1.39.0
+
+# XAI (Explainable AI)
+shap==0.46.0
+
+# Utilities
+tqdm==4.66.5
+requests==2.31.0
+colorama==0.4.6
+
+# Optional: Packet capture (may not work on Streamlit Cloud, falls back to mock)
+scapy==2.5.0
